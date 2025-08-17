@@ -1,0 +1,33 @@
+*,
+input {
+  color: #9caf88;
+}
+
+.search-input {
+  width: 500px;
+  padding: 8px;
+}
+
+.results-list {
+  width: 515px;
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  border: 2px solid beige;
+  max-height: 500px;
+  overflow-y: scroll;
+}
+
+li {
+  color: #9caf88;
+  padding: 10px;
+  margin: 0px;
+}
+
+li:not(:last-child) {
+  border-bottom: 2px solid beige;
+}
+
+li:hover {
+  background-color: beige;
+}
